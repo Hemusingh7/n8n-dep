@@ -1,0 +1,13 @@
+{
+ "name": "n8n-deploy-v2",
+ "version": "1.0.0",
+ "scripts": {
+  "start": "n8n start"
+ },
+ "dependencies": {
+  "n8n": "^2.1.5"
+ },
+ "engines": {
+  "node": ">=18.0.0"
+ }
+}
